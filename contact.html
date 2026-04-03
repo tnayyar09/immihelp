@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Global Immigration Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-left">
+                    <a href="tel:+917888525380"><i class="fas fa-phone"></i> +91 78885 25380</a>
+                    <a href="mailto:info@globalimmigration.com"><i class="fas fa-envelope"></i> info@globalimmigration.com</a>
+                </div>
+                <div class="top-right">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-globe-americas"></i>
+                    <span>Global Immigration</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="#" class="btn-primary" onclick="openConsultationForm()">Free Consultation</a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <p>We're here to answer all your immigration queries</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Contact</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-info-grid">
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+                    <a href="tel:+917888525380">+91 78885 25380</a>
+                    <a href="tel:+911234567890">+91 12345 67890</a>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>We'll respond within 24 hours</p>
+                    <a href="mailto:info@globalimmigration.com">info@globalimmigration.com</a>
+                    <a href="mailto:support@globalimmigration.com">support@globalimmigration.com</a>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Visit Office</h3>
+                    <p>Walk-in consultation available</p>
+                    <address>123 Business Park,<br>Connaught Place,<br>New Delhi - 110001</address>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Instant messaging support</p>
+                    <a href="https://wa.me/917888525380" target="_blank">Chat on WhatsApp</a>
+                    <span>Available 24/7</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map Section -->
+    <section class="contact-main-section">
+        <div class="container">
+            <div class="contact-main-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <div class="section-header">
+                        <span class="section-subtitle">Send Us a Message</span>
+                        <h2>Have Questions? Let's Talk!</h2>
+                        <p>Fill out the form below and our team will get back to you shortly</p>
+                    </div>
+                    <form id="contactForm" class="contact-form" onsubmit="submitContactForm(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Full Name *</label>
+                                <input type="text" name="name" required placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number *</label>
+                                <input type="tel" name="phone" required placeholder="Enter your phone number" pattern="[0-9]{10}">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Email Address *</label>
+                                <input type="email" name="email" required placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label>Subject *</label>
+                                <select name="subject" required>
+                                    <option value="">Select Subject</option>
+                                    <option value="General Inquiry">General Inquiry</option>
+                                    <option value="Service Information">Service Information</option>
+                                    <option value="Visa Application Status">Visa Application Status</option>
+                                    <option value="Book Consultation">Book Consultation</option>
+                                    <option value="Complaint">Complaint</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Country of Interest</label>
+                                <select name="country">
+                                    <option value="">Select Country</option>
+                                    <option value="Canada">Canada</option>
+                                    <option value="Australia">Australia</option>
+                                    <option value="USA">USA</option>
+                                    <option value="UK">UK</option>
+                                    <option value="Germany">Germany</option>
+                                    <option value="New Zealand">New Zealand</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Service Type</label>
+                                <select name="service">
+                                    <option value="">Select Service</option>
+                                    <option value="Study Visa">Study Visa</option>
+                                    <option value="Work Visa">Work Visa</option>
+                                    <option value="Tourist Visa">Tourist Visa</option>
+                                    <option value="PR Services">PR Services</option>
+                                    <option value="Business Visa">Business Visa</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Your Message *</label>
+                            <textarea name="message" rows="6" required placeholder="Tell us about your requirements or questions..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Preferred Contact Method *</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="contact_method" value="Phone" checked>
+                                    <span>Phone Call</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="contact_method" value="Email">
+                                    <span>Email</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="contact_method" value="WhatsApp">
+                                    <span>WhatsApp</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="newsletter">
+                                Subscribe to our newsletter for immigration updates
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="contact-sidebar">
+                    <!-- Office Hours -->
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-clock"></i> Office Hours</h3>
+                        <ul class="office-hours">
+                            <li>
+                                <span>Monday - Friday</span>
+                                <strong>9:00 AM - 6:00 PM</strong>
+                            </li>
+                            <li>
+                                <span>Saturday</span>
+                                <strong>10:00 AM - 4:00 PM</strong>
+                            </li>
+                            <li>
+                                <span>Sunday</span>
+                                <strong>Closed</strong>
+                            </li>
+                        </ul>
+                        <div class="urgent-contact">
+                            <p><strong>Emergency/Urgent Queries:</strong></p>
+                            <a href="https://wa.me/917888525380" target="_blank" class="whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> WhatsApp 24/7
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-bolt"></i> Quick Actions</h3>
+                        <div class="quick-actions">
+                            <a href="#" onclick="openConsultationForm()" class="quick-action-btn">
+                                <i class="fas fa-calendar-check"></i>
+                                Book Free Consultation
+                            </a>
+                            <a href="services.html" class="quick-action-btn">
+                                <i class="fas fa-list"></i>
+                                Browse Services
+                            </a>
+                            <a href="tel:+917888525380" class="quick-action-btn">
+                                <i class="fas fa-phone"></i>
+                                Call Now
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-share-alt"></i> Connect With Us</h3>
+                        <div class="social-connect">
+                            <a href="#" class="social-btn facebook">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="#" class="social-btn instagram">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" class="social-btn linkedin">
+                                <i class="fab fa-linkedin-in"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" class="social-btn youtube">
+                                <i class="fab fa-youtube"></i>
+                                <span>YouTube</span>
+                            </a>
+                            <a href="#" class="social-btn twitter">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Download Brochure -->
+                    <div class="sidebar-card download-card">
+                        <i class="fas fa-file-pdf"></i>
+                        <h3>Download Our Brochure</h3>
+                        <p>Get detailed information about all our services</p>
+                        <a href="#" class="btn-outline btn-block">
+                            <i class="fas fa-download"></i> Download PDF
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Locations</h2>
+                <p>Visit our offices across India</p>
+            </div>
+        </div>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.9747290064174!2d77.21787831455415!3d28.635637482420368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd371d4e2d7d%3A0xb8f6d1b4c4a0e8f0!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- Branch Offices -->
+    <section class="branch-offices">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Pan India Presence</span>
+                <h2>Our Branch Offices</h2>
+            </div>
+            <div class="branches-grid">
+                <div class="branch-card">
+                    <div class="branch-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>New Delhi (Head Office)</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Business Park, Connaught Place, New Delhi - 110001</p>
+                    <p><i class="fas fa-phone"></i> +91 78885 25380</p>
+                    <a href="#" class="branch-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="branch-card">
+                    <div class="branch-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Mumbai</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 456 Trade Center, Andheri West, Mumbai - 400053</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43211</p>
+                    <a href="#" class="branch-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="branch-card">
+                    <div class="branch-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Bangalore</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 789 Tech Park, Koramangala, Bangalore - 560095</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43212</p>
+                    <a href="#" class="branch-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="branch-card">
+                    <div class="branch-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Chandigarh</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> SCO 321, Sector 17, Chandigarh - 160017</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43213</p>
+                    <a href="#" class="branch-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Got Questions?</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Find quick answers to common immigration queries</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How long does the visa processing take?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Processing time varies by country and visa type. Typically, study visas take 4-8 weeks, work visas 8-12 weeks, and PR applications 6-12 months. We provide regular updates throughout the process.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What are your consultation charges?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The first consultation is absolutely FREE! During this session, we assess your profile, discuss options, and provide a clear roadmap. Service fees are discussed transparently based on your chosen service.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you provide refund if visa gets rejected?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We have a 98% success rate. In case of rejection due to our error, we offer a refund as per our refund policy. Government fees and third-party charges are non-refundable. We also offer free reapplication support.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I track my application status online?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We provide a dedicated client portal where you can track your application status 24/7. You'll also receive regular email and WhatsApp updates at every milestone of your application.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you help with post-landing services?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! Our services don't end with visa approval. We assist with accommodation, job search, SIN/TFN application, bank account opening, and settling in your new country.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Which countries do you provide services for?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We specialize in Canada, Australia, USA, UK, Germany, New Zealand, and most European countries. We also handle applications for Singapore, UAE, and other popular destinations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Still Have Questions?</h2>
+                <p>Our immigration experts are just a call away!</p>
+                <div class="cta-buttons">
+                    <a href="#" onclick="openConsultationForm()" class="btn-primary btn-large">Book Free Consultation</a>
+                    <a href="tel:+917888525380" class="btn-outline btn-large">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-globe-americas"></i>
+                        <span>Global Immigration</span>
+                    </div>
+                    <p>Your trusted partner for immigration services worldwide. We make your dreams of living abroad a reality.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Study Visa</a></li>
+                        <li><a href="services.html">Work Visa</a></li>
+                        <li><a href="services.html">Tourist Visa</a></li>
+                        <li><a href="services.html">PR Services</a></li>
+                        <li><a href="services.html">Business Visa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Business Park, New Delhi, India</li>
+                        <li><i class="fas fa-phone"></i> +91 78885 25380</li>
+                        <li><i class="fas fa-envelope"></i> info@globalimmigration.com</li>
+                        <li><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Global Immigration Services. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Refund Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/917888525380" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Consultation Form Modal -->
+    <div id="consultationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Book Free Consultation</h2>
+            <p>Fill in your details and our expert will contact you shortly</p>
+            <form id="consultationForm" onsubmit="submitConsultationForm(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" name="phone" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Country of Interest *</label>
+                        <select name="country" required>
+                            <option value="">Select Country</option>
+                            <option value="Canada">Canada</option>
+                            <option value="Australia">Australia</option>
+                            <option value="USA">USA</option>
+                            <option value="UK">UK</option>
+                            <option value="Germany">Germany</option>
+                            <option value="New Zealand">New Zealand</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Service Required *</label>
+                    <select name="service" required>
+                        <option value="">Select Service</option>
+                        <option value="Study Visa">Study Visa</option>
+                        <option value="Work Visa">Work Visa</option>
+                        <option value="Tourist Visa">Tourist Visa</option>
+                        <option value="PR Services">PR Services</option>
+                        <option value="Business Visa">Business Visa</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn-primary btn-block">Submit & Connect on WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

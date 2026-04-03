@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Global Immigration Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-left">
+                    <a href="tel:+917888525380"><i class="fas fa-phone"></i> +91 78885 25380</a>
+                    <a href="mailto:info@globalimmigration.com"><i class="fas fa-envelope"></i> info@globalimmigration.com</a>
+                </div>
+                <div class="top-right">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-globe-americas"></i>
+                    <span>Global Immigration</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="#" class="btn-primary" onclick="openConsultationForm()">Free Consultation</a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Immigration Services</h1>
+            <p>Comprehensive visa and immigration solutions for your global aspirations</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Services</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Filter & Grid -->
+    <section class="services-section">
+        <div class="container">
+            <!-- Filter Tabs -->
+            <div class="service-filters">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th"></i> All Services
+                </button>
+                <button class="filter-btn" data-filter="study">
+                    <i class="fas fa-graduation-cap"></i> Study Visa
+                </button>
+                <button class="filter-btn" data-filter="work">
+                    <i class="fas fa-briefcase"></i> Work Visa
+                </button>
+                <button class="filter-btn" data-filter="tourist">
+                    <i class="fas fa-plane-departure"></i> Tourist Visa
+                </button>
+                <button class="filter-btn" data-filter="pr">
+                    <i class="fas fa-home"></i> PR Services
+                </button>
+                <button class="filter-btn" data-filter="business">
+                    <i class="fas fa-chart-line"></i> Business Visa
+                </button>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="services-main-grid">
+                <!-- Study Visa Services -->
+                <div class="service-detail-card" data-category="study">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Canada Study Visa</h3>
+                            <span class="service-tag">Study Visa</span>
+                        </div>
+                    </div>
+                    <p>Study at top Canadian universities with our expert guidance. We assist with admissions, visa processing, and pre-departure support.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> University Selection & Application</li>
+                        <li><i class="fas fa-check-circle"></i> Student Visa Processing</li>
+                        <li><i class="fas fa-check-circle"></i> SOP & LOR Preparation</li>
+                        <li><i class="fas fa-check-circle"></i> Scholarship Guidance</li>
+                        <li><i class="fas fa-check-circle"></i> Post-Study Work Permit</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹50,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Canada Study Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="study">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Australia Study Visa</h3>
+                            <span class="service-tag">Study Visa</span>
+                        </div>
+                    </div>
+                    <p>Pursue your education in Australia's world-class institutions. Complete support from admission to visa approval.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Course & University Selection</li>
+                        <li><i class="fas fa-check-circle"></i> Visa Subclass 500 Processing</li>
+                        <li><i class="fas fa-check-circle"></i> GTE Statement Preparation</li>
+                        <li><i class="fas fa-check-circle"></i> OSHC Arrangement</li>
+                        <li><i class="fas fa-check-circle"></i> Dependent Visa Support</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹55,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Australia Study Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="study">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>UK Study Visa</h3>
+                            <span class="service-tag">Study Visa</span>
+                        </div>
+                    </div>
+                    <p>Get admission to prestigious UK universities. Expert assistance for Student Route visa applications.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> UCAS Application Support</li>
+                        <li><i class="fas fa-check-circle"></i> Student Route Visa Processing</li>
+                        <li><i class="fas fa-check-circle"></i> CAS Letter Guidance</li>
+                        <li><i class="fas fa-check-circle"></i> Financial Documentation</li>
+                        <li><i class="fas fa-check-circle"></i> Graduate Route Visa Info</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹60,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('UK Study Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="study">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>USA Study Visa (F1)</h3>
+                            <span class="service-tag">Study Visa</span>
+                        </div>
+                    </div>
+                    <p>Realize your American dream with F1 student visa. Complete guidance from application to visa interview.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> University Application & I-20</li>
+                        <li><i class="fas fa-check-circle"></i> F1 Visa Processing</li>
+                        <li><i class="fas fa-check-circle"></i> SEVIS Fee Payment</li>
+                        <li><i class="fas fa-check-circle"></i> Visa Interview Preparation</li>
+                        <li><i class="fas fa-check-circle"></i> OPT & CPT Guidance</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹70,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('USA Study Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <!-- Work Visa Services -->
+                <div class="service-detail-card" data-category="work">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Canada Work Permit</h3>
+                            <span class="service-tag">Work Visa</span>
+                        </div>
+                    </div>
+                    <p>Secure your career in Canada with work permit assistance. LMIA support and job search services included.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> LMIA Application Support</li>
+                        <li><i class="fas fa-check-circle"></i> Work Permit Processing</li>
+                        <li><i class="fas fa-check-circle"></i> Job Search Assistance</li>
+                        <li><i class="fas fa-check-circle"></i> Employer Matching</li>
+                        <li><i class="fas fa-check-circle"></i> Work Permit Extension</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹80,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Canada Work Permit')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="work">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Australia Work Visa</h3>
+                            <span class="service-tag">Work Visa</span>
+                        </div>
+                    </div>
+                    <p>Work in Australia with skilled migration visa. TSS and employer-sponsored visa services available.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Subclass 482 (TSS) Visa</li>
+                        <li><i class="fas fa-check-circle"></i> Subclass 186 (ENS) Visa</li>
+                        <li><i class="fas fa-check-circle"></i> Skills Assessment</li>
+                        <li><i class="fas fa-check-circle"></i> Job Offer Assistance</li>
+                        <li><i class="fas fa-check-circle"></i> Pathway to PR</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹85,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Australia Work Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="work">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>UK Skilled Worker Visa</h3>
+                            <span class="service-tag">Work Visa</span>
+                        </div>
+                    </div>
+                    <p>Build your career in the UK with skilled worker visa. Certificate of Sponsorship support included.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Job Search in Shortage Occupation</li>
+                        <li><i class="fas fa-check-circle"></i> CoS Processing</li>
+                        <li><i class="fas fa-check-circle"></i> Visa Application Support</li>
+                        <li><i class="fas fa-check-circle"></i> Dependent Visa Assistance</li>
+                        <li><i class="fas fa-check-circle"></i> ILR Pathway Guidance</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹90,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('UK Skilled Worker Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="work">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Germany Job Seeker Visa</h3>
+                            <span class="service-tag">Work Visa</span>
+                        </div>
+                    </div>
+                    <p>Find employment in Germany with job seeker visa. 6 months to search for qualified employment.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Qualification Assessment</li>
+                        <li><i class="fas fa-check-circle"></i> Visa Application Processing</li>
+                        <li><i class="fas fa-check-circle"></i> Job Portal Registration</li>
+                        <li><i class="fas fa-check-circle"></i> Interview Preparation</li>
+                        <li><i class="fas fa-check-circle"></i> Work Permit Conversion</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹75,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Germany Job Seeker Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <!-- Tourist Visa Services -->
+                <div class="service-detail-card" data-category="tourist">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-plane-departure"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Canada Visitor Visa</h3>
+                            <span class="service-tag">Tourist Visa</span>
+                        </div>
+                    </div>
+                    <p>Explore Canada's beauty with visitor visa. Quick processing and high approval rate guaranteed.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Complete Documentation</li>
+                        <li><i class="fas fa-check-circle"></i> Online Application Filing</li>
+                        <li><i class="fas fa-check-circle"></i> Biometrics Assistance</li>
+                        <li><i class="fas fa-check-circle"></i> Travel Itinerary Planning</li>
+                        <li><i class="fas fa-check-circle"></i> Multiple Entry Visa</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹15,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Canada Visitor Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="tourist">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-plane-departure"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>USA Tourist Visa (B1/B2)</h3>
+                            <span class="service-tag">Tourist Visa</span>
+                        </div>
+                    </div>
+                    <p>Visit USA for tourism or business. Expert interview preparation and documentation support.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> DS-160 Form Assistance</li>
+                        <li><i class="fas fa-check-circle"></i> Visa Fee Payment</li>
+                        <li><i class="fas fa-check-circle"></i> Interview Scheduling</li>
+                        <li><i class="fas fa-check-circle"></i> Mock Interview Sessions</li>
+                        <li><i class="fas fa-check-circle"></i> Post-Approval Guidance</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹18,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('USA Tourist Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="tourist">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-plane-departure"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Schengen Visa</h3>
+                            <span class="service-tag">Tourist Visa</span>
+                        </div>
+                    </div>
+                    <p>Travel to 27 European countries with single Schengen visa. Fast-track processing available.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Country-specific Application</li>
+                        <li><i class="fas fa-check-circle"></i> Travel Insurance Arrangement</li>
+                        <li><i class="fas fa-check-circle"></i> Hotel & Flight Bookings</li>
+                        <li><i class="fas fa-check-circle"></i> Visa Center Appointment</li>
+                        <li><i class="fas fa-check-circle"></i> 27 Countries Access</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹12,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Schengen Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="tourist">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-plane-departure"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>UK Visit Visa</h3>
+                            <span class="service-tag">Tourist Visa</span>
+                        </div>
+                    </div>
+                    <p>Visit UK for tourism, business or to meet family. Standard and priority services available.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Online Application Support</li>
+                        <li><i class="fas fa-check-circle"></i> Financial Documentation</li>
+                        <li><i class="fas fa-check-circle"></i> Invitation Letter Guidance</li>
+                        <li><i class="fas fa-check-circle"></i> Priority Service Option</li>
+                        <li><i class="fas fa-check-circle"></i> 6-Month to 10-Year Visa</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹16,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('UK Visit Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <!-- PR Services -->
+                <div class="service-detail-card" data-category="pr">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Canada PR (Express Entry)</h3>
+                            <span class="service-tag">PR Services</span>
+                        </div>
+                    </div>
+                    <p>Get Canadian permanent residency through Express Entry. CRS score optimization and complete support.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> CRS Score Assessment</li>
+                        <li><i class="fas fa-check-circle"></i> Profile Creation & Submission</li>
+                        <li><i class="fas fa-check-circle"></i> ITA Application Processing</li>
+                        <li><i class="fas fa-check-circle"></i> Medical & Police Clearance</li>
+                        <li><i class="fas fa-check-circle"></i> Landing & Settlement Support</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹1,50,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Canada PR Express Entry')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="pr">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Canada PNP</h3>
+                            <span class="service-tag">PR Services</span>
+                        </div>
+                    </div>
+                    <p>Provincial Nominee Program for faster PR. Province-specific application support.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Province Selection</li>
+                        <li><i class="fas fa-check-circle"></i> NOI Response Preparation</li>
+                        <li><i class="fas fa-check-circle"></i> Provincial Nomination</li>
+                        <li><i class="fas fa-check-circle"></i> Federal PR Application</li>
+                        <li><i class="fas fa-check-circle"></i> 600 CRS Points Boost</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹1,80,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Canada PNP')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="pr">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Australia PR (Subclass 189)</h3>
+                            <span class="service-tag">PR Services</span>
+                        </div>
+                    </div>
+                    <p>Skilled Independent visa for Australian PR. Points-based system with complete guidance.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Skills Assessment</li>
+                        <li><i class="fas fa-check-circle"></i> EOI Submission</li>
+                        <li><i class="fas fa-check-circle"></i> Points Calculation</li>
+                        <li><i class="fas fa-check-circle"></i> Visa Application</li>
+                        <li><i class="fas fa-check-circle"></i> Health & Character Check</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹2,00,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Australia PR')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="pr">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>USA Green Card (EB Categories)</h3>
+                            <span class="service-tag">PR Services</span>
+                        </div>
+                    </div>
+                    <p>Employment-based green card application. EB-1, EB-2, EB-3 categories covered.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Category Assessment</li>
+                        <li><i class="fas fa-check-circle"></i> PERM Labor Certification</li>
+                        <li><i class="fas fa-check-circle"></i> I-140 Petition</li>
+                        <li><i class="fas fa-check-circle"></i> Adjustment of Status</li>
+                        <li><i class="fas fa-check-circle"></i> Green Card Approval</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹3,00,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('USA Green Card')">Apply Now</button>
+                    </div>
+                </div>
+
+                <!-- Business Visa Services -->
+                <div class="service-detail-card" data-category="business">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Canada Start-up Visa</h3>
+                            <span class="service-tag">Business Visa</span>
+                        </div>
+                    </div>
+                    <p>Launch your innovative business in Canada. Connect with designated organizations for support.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Business Plan Development</li>
+                        <li><i class="fas fa-check-circle"></i> Designated Organization Connect</li>
+                        <li><i class="fas fa-check-circle"></i> Letter of Support</li>
+                        <li><i class="fas fa-check-circle"></i> Work Permit Processing</li>
+                        <li><i class="fas fa-check-circle"></i> Pathway to PR</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹2,50,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Canada Start-up Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="business">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>UK Innovator Founder Visa</h3>
+                            <span class="service-tag">Business Visa</span>
+                        </div>
+                    </div>
+                    <p>Establish your innovative business in UK. Endorsement from approved body required.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Business Idea Validation</li>
+                        <li><i class="fas fa-check-circle"></i> Endorsing Body Application</li>
+                        <li><i class="fas fa-check-circle"></i> Investment Planning</li>
+                        <li><i class="fas fa-check-circle"></i> Visa Application Support</li>
+                        <li><i class="fas fa-check-circle"></i> ILR After 3 Years</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹3,50,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('UK Innovator Founder Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="business">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>Australia Business Innovation Visa</h3>
+                            <span class="service-tag">Business Visa</span>
+                        </div>
+                    </div>
+                    <p>Business and investment visa for entrepreneurs. Subclass 188 and 888 pathway.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Business Assessment</li>
+                        <li><i class="fas fa-check-circle"></i> State Nomination</li>
+                        <li><i class="fas fa-check-circle"></i> EOI & Invitation</li>
+                        <li><i class="fas fa-check-circle"></i> Provisional Visa (188)</li>
+                        <li><i class="fas fa-check-circle"></i> Permanent Visa (888)</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹3,00,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('Australia Business Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="service-detail-card" data-category="business">
+                    <div class="service-detail-header">
+                        <div class="service-detail-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="service-detail-title">
+                            <h3>USA Investor Visa (EB-5)</h3>
+                            <span class="service-tag">Business Visa</span>
+                        </div>
+                    </div>
+                    <p>Invest in US economy and get green card. Minimum investment from $800,000.</p>
+                    <ul class="service-detail-features">
+                        <li><i class="fas fa-check-circle"></i> Investment Opportunity Analysis</li>
+                        <li><i class="fas fa-check-circle"></i> Regional Center Selection</li>
+                        <li><i class="fas fa-check-circle"></i> I-526 Petition</li>
+                        <li><i class="fas fa-check-circle"></i> Conditional Green Card</li>
+                        <li><i class="fas fa-check-circle"></i> Permanent Green Card</li>
+                    </ul>
+                    <div class="service-detail-footer">
+                        <div class="service-price">
+                            <span>Starting from</span>
+                            <h4>₹5,00,000</h4>
+                        </div>
+                        <button class="btn-primary" onclick="openServiceForm('USA EB-5 Investor Visa')">Apply Now</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services -->
+    <section class="additional-services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Value Added Services</span>
+                <h2>Additional Support Services</h2>
+                <p>Comprehensive support beyond visa processing</p>
+            </div>
+            <div class="additional-services-grid">
+                <div class="additional-service-card">
+                    <i class="fas fa-language"></i>
+                    <h3>IELTS/PTE Coaching</h3>
+                    <p>Expert coaching for language proficiency tests</p>
+                </div>
+                <div class="additional-service-card">
+                    <i class="fas fa-file-signature"></i>
+                    <h3>Document Translation</h3>
+                    <p>Certified translation services for all documents</p>
+                </div>
+                <div class="additional-service-card">
+                    <i class="fas fa-plane"></i>
+                    <h3>Travel Arrangements</h3>
+                    <p>Flight booking and travel insurance assistance</p>
+                </div>
+                <div class="additional-service-card">
+                    <i class="fas fa-hotel"></i>
+                    <h3>Accommodation Support</h3>
+                    <p>Help with finding housing in your destination</p>
+                </div>
+                <div class="additional-service-card">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Job Search Assistance</h3>
+                    <p>Resume building and job portal registration</p>
+                </div>
+                <div class="additional-service-card">
+                    <i class="fas fa-university"></i>
+                    <h3>Education Loan</h3>
+                    <p>Connect with financial institutions for loans</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Not Sure Which Service is Right for You?</h2>
+                <p>Book a free consultation and let our experts guide you!</p>
+                <div class="cta-buttons">
+                    <a href="#" onclick="openConsultationForm()" class="btn-primary btn-large">Book Free Consultation</a>
+                    <a href="contact.html" class="btn-outline btn-large">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-globe-americas"></i>
+                        <span>Global Immigration</span>
+                    </div>
+                    <p>Your trusted partner for immigration services worldwide. We make your dreams of living abroad a reality.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Study Visa</a></li>
+                        <li><a href="services.html">Work Visa</a></li>
+                        <li><a href="services.html">Tourist Visa</a></li>
+                        <li><a href="services.html">PR Services</a></li>
+                        <li><a href="services.html">Business Visa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Business Park, New Delhi, India</li>
+                        <li><i class="fas fa-phone"></i> +91 78885 25380</li>
+                        <li><i class="fas fa-envelope"></i> info@globalimmigration.com</li>
+                        <li><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Global Immigration Services. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Refund Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/917888525380" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Service Form Modal (Opens for each service) -->
+    <div id="serviceModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeServiceForm()">&times;</span>
+            <h2 id="serviceTitle">Apply for Service</h2>
+            <p>Fill in your details to get started with this service</p>
+            <form id="serviceForm" onsubmit="submitServiceForm(event)">
+                <input type="hidden" id="selectedService" name="service">
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" name="phone" required pattern="[0-9]{10}">
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Age</label>
+                        <input type="number" name="age" min="18" max="65">
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Current Location *</label>
+                        <input type="text" name="location" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Education Level *</label>
+                        <select name="education" required>
+                            <option value="">Select Education</option>
+                            <option value="High School">High School</option>
+                            <option value="Diploma">Diploma</option>
+                            <option value="Bachelor's">Bachelor's Degree</option>
+                            <option value="Master's">Master's Degree</option>
+                            <option value="PhD">PhD</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Work Experience (Years)</label>
+                    <input type="number" name="experience" min="0" max="50">
+                </div>
+                
+                <div class="form-group">
+                    <label>English Language Test Score (if any)</label>
+                    <input type="text" name="language_score" placeholder="e.g., IELTS 7.0, PTE 65">
+                </div>
+                
+                <div class="form-group">
+                    <label>When do you plan to apply? *</label>
+                    <select name="timeline" required>
+                        <option value="">Select Timeline</option>
+                        <option value="Immediately">Immediately (Within 1 month)</option>
+                        <option value="1-3 months">1-3 Months</option>
+                        <option value="3-6 months">3-6 Months</option>
+                        <option value="6-12 months">6-12 Months</option>
+                        <option value="Not Sure">Not Sure</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Additional Comments/Questions</label>
+                    <textarea name="message" rows="4" placeholder="Tell us more about your requirements..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="terms" required>
+                        I agree to the Terms & Conditions and Privacy Policy
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn-primary btn-block">Submit & Connect on WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Consultation Form Modal -->
+    <div id="consultationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Book Free Consultation</h2>
+            <p>Fill in your details and our expert will contact you shortly</p>
+            <form id="consultationForm" onsubmit="submitConsultationForm(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" name="phone" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Country of Interest *</label>
+                        <select name="country" required>
+                            <option value="">Select Country</option>
+                            <option value="Canada">Canada</option>
+                            <option value="Australia">Australia</option>
+                            <option value="USA">USA</option>
+                            <option value="UK">UK</option>
+                            <option value="Germany">Germany</option>
+                            <option value="New Zealand">New Zealand</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Service Required *</label>
+                    <select name="service" required>
+                        <option value="">Select Service</option>
+                        <option value="Study Visa">Study Visa</option>
+                        <option value="Work Visa">Work Visa</option>
+                        <option value="Tourist Visa">Tourist Visa</option>
+                        <option value="PR Services">PR Services</option>
+                        <option value="Business Visa">Business Visa</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn-primary btn-block">Submit & Connect on WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
